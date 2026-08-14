@@ -1,0 +1,22 @@
+# build artifacts
+*.o
+*.out
+*.exe
+*.dSYM/
+build/
+.DS_Store
+
+# compiled binaries (named per-project)
+zoo
+vehicle_factory
+parking_lot
+hr_system
+enrollment
+image_transform
+library
+bst_students
+pa3
+inventory
+rpg_pathfind
+trading_bot
+main
